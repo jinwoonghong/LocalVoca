@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Read(//d/project/CheckVocaGe//**)",
+      "Read(//d/project/CheckVocaGe/**)",
+      "Bash(git config:*)",
+      "Bash(git remote add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
